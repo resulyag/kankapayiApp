@@ -22,8 +22,20 @@
       },
       "edgeToEdgeEnabled": true
     },
+    "scheme": "kankapayiapp",
+    "plugins": [
+      "expo-router"
+    ],
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "supabase": {
+        "url": "https://ylvvzfqzdojqfioikaph.supabase.co",
+        "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsdnZ6ZnF6ZG9qcWZpb2lrYXBoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzAyMTk3NTEsImV4cCI6MjA4NTc5NTc1MX0.9AW1ST7WBgGHrWRTD3K4yx8PKzKHkOVB4JGZYNyE6S0",
+        "bucket": "listing-images"
+      }
     }
   }
 }

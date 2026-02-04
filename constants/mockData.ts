@@ -1,0 +1,46 @@
+import { Listing } from '../types';
+
+export const MOCK_LISTINGS: Listing[] = [
+    {
+        id: '1',
+        type: 'room',
+        title: 'Kadıköy\'de Sahile Yakın Aydınlık Oda',
+        description: 'Moda sahiline 5 dakika yürüme mesafesinde, geniş pencereli ve ferah bir oda. Evde her türlü imkan mevcuttur.',
+        price: 8500,
+        location: 'Caferağa, Kadıköy',
+        city: 'İstanbul',
+        images: ['https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'],
+        createdAt: Date.now() - 86400000 * 2,
+        ownerName: 'Mert Yılmaz',
+        ownerAvatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
+        features: ['Wifi', 'Eşyalı', 'Balkon', 'Beyaz Eşya'],
+    },
+    {
+        id: '2',
+        type: 'roommate',
+        title: 'Beşiktaş Çarşıda Ev Arkadaşı Arıyorum',
+        description: 'Beşiktaş merkezde bulunan evime uyumlu, temiz bir ev arkadaşı arıyorum. Ben mühendisim, sakin bir hayatım var.',
+        price: 12000,
+        location: 'Cihannüma, Beşiktaş',
+        city: 'İstanbul',
+        images: ['https://images.unsplash.com/photo-1598927434329-8059927d13f7?auto=format&fit=crop&w=800&q=80'],
+        createdAt: Date.now() - 86400000 * 5,
+        ownerName: 'Selen Kaya',
+        ownerAvatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+        features: ['Merkezi Konum', 'Klima', 'Asansör'],
+    },
+    {
+        id: '3',
+        type: 'room',
+        title: 'Ankara Çankaya\'da Modern Dairede Oda',
+        description: 'Tunalı civarında lüks bir dairenin bir odası kiralıktır. Evde Netflix, sınırsız internet mevcuttur.',
+        price: 7000,
+        location: 'Kavaklıdere, Çankaya',
+        city: 'Ankara',
+        images: ['https://images.unsplash.com/photo-1560184897-af75bb79f053?auto=format&fit=crop&w=800&q=80'],
+        createdAt: Date.now() - 86400000 * 1,
+        ownerName: 'Can Mert',
+        ownerAvatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
+        features: ['Doğalgaz', 'Fiber İnternet', 'Otopark'],
+    }
+];
